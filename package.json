@@ -1,5 +1,5 @@
 {
-  "name": "新版个人主页",
+  "name": "PeiQi's HomePage",
   "version": "1.0.0",
   "scripts": {
     "dev": "rsbuild dev --open",
